@@ -5,7 +5,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>مركز تحميل التطبيقات</title>
     <style>
-        /* تنسيقات عامة للصفحة */
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #f4f6f9;
@@ -30,7 +29,6 @@
             font-size: 24px;
         }
 
-        /* حاوية التطبيقات */
         .apps-container {
             display: flex;
             flex-wrap: wrap;
@@ -40,7 +38,6 @@
             max-width: 1200px;
         }
 
-        /* تنسيق بطاقة التطبيق */
         .app-card {
             background: white;
             border-radius: 15px;
@@ -56,11 +53,10 @@
             transform: translateY(-5px);
         }
 
-        /* صورة التطبيق */
         .app-image {
             width: 100%;
             height: 180px;
-            background-color: #ddd; /* لون خلفية مؤقت في حال عدم وجود صورة */
+            background-color: #eee;
             object-fit: cover;
         }
 
@@ -78,7 +74,6 @@
             padding: 0 10px;
         }
 
-        /* زر التحميل */
         .download-btn {
             display: inline-block;
             background-color: #3498db;
@@ -94,7 +89,6 @@
             background-color: #2980b9;
         }
 
-        /* أيقونة تحميل بسيطة بجانب النص */
         .download-btn::before {
             content: "⬇ ";
         }
@@ -109,24 +103,24 @@
     <div class="apps-container">
 
         <div class="app-card">
-            <img src="https://via.placeholder.com/300x180?text=Gemini+Pro" alt="Gemini pro" class="app-image">
+            <img src="gemini.jpg" alt="Gemini pro" class="app-image">
             <h2 class="app-title">Gemini Pro</h2>
             <p class="app-desc">النسخة المتطورة من الذكاء الاصطناعي لتجربة أكثر ذكاءً.</p>
-            <a href="#" class="download-btn" target="_blank">تحميل التطبيق</a>
+            <a href="https://drive.google.com/file/d/143qNeHUC8zCEx0W7VKCtFZQCc9bHkZEn/view?usp=drivesdk" class="download-btn" target="_blank">تحميل التطبيق</a>
         </div>
 
         <div class="app-card">
-            <img src="https://via.placeholder.com/300x180?text=Video+Motion+Ai" alt="Video Motion Ai" class="app-image">
+            <img src="video.jpg" alt="Video Motion Ai" class="app-image">
             <h2 class="app-title">Video Motion Ai</h2>
             <p class="app-desc">حول نصوصك وأفكارك إلى فيديوهات متحركة مذهلة.</p>
             <a href="#" class="download-btn" target="_blank">تحميل التطبيق</a>
         </div>
 
         <div class="app-card">
-            <img src="https://via.placeholder.com/300x180?text=YOUTUBE+VIP" alt="YOUTUBE VIP" class="app-image">
+            <img src="youtube.jpg" alt="YOUTUBE VIP" class="app-image">
             <h2 class="app-title">YOUTUBE VIP</h2>
             <p class="app-desc">تمتع بمشاهدة الفيديوهات بدون إعلانات وبميزات حصرية.</p>
-            <a href="#" class="download-btn" target="_blank">تحميل التطبيق</a>
+            <a href="https://drive.google.com/file/d/1gggFZ6dexNBK2gzxVHdd3Zakz1-pr3dc/view?usp=drivesdk" class="download-btn" target="_blank">تحميل التطبيق</a>
         </div>
 
     </div>
